@@ -57,3 +57,6 @@ bun.lock
 # Telegram MTProto session data (contains auth secrets)
 data/telegram-mtproto/
 .venv_ffmpeg/*
+
+# Process IDs are local runtime state.
+.supervisor.pid
